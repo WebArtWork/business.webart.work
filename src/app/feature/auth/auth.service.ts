@@ -1,7 +1,7 @@
 import { computed, inject, Service, signal } from '@angular/core';
 import type { Auth, User } from 'firebase/auth';
 import { AccountService } from '../account/account.service';
-import { UserDataService } from '../account/user-data.service';
+import type { SyncedStore } from '../account/synced-store';
 import { FirebaseService } from '../firebase/firebase.service';
 import { PRACTICE_STORAGE_KEY } from '../practice/practice-score';
 import { READING_STORAGE_KEY } from '../reading/reading.model';
@@ -14,7 +14,6 @@ import { READING_STORAGE_KEY } from '../reading/reading.model';
 export class AuthService {
 	private readonly _firebase = inject(FirebaseService);
 	private readonly _account = inject(AccountService);
-	private readonly _data = inject(UserDataService);
 
 	/**
 	 * `undefined` until Firebase restores the session; `null` only when even a guest could not be signed in.
@@ -23,6 +22,9 @@ export class AuthService {
 	readonly user = signal<User | null | undefined>(undefined, { equal: () => false });
 	/** A guest: signed in, but not with Google yet. */
 	readonly isGuest = computed(() => this.user()?.isAnonymous === true);
+
+	/** The progress kept in this browser; each store adds itself. */
+	readonly stores = new Set<Pick<SyncedStore<unknown, unknown>, 'flush' | 'close' | 'open' | 'forget'>>();
 
 	private _ready: Promise<void> | null = null;
 
@@ -52,9 +54,8 @@ export class AuthService {
 		} catch (error) {
 			const credential = GoogleAuthProvider.credentialFromError(error as never);
 			if (!guest || (error as { code?: string }).code !== 'auth/credential-already-in-use' || !credential) throw error;
-			const guestScores = await this._data.loadScores(guest.uid);
+			// the guest's results are on this device too, and move over when the progress services see the new user
 			user = (await signInWithCredential(auth, credential)).user;
-			await this._data.mergeScores(user.uid, guestScores);
 		}
 
 		this.user.set(user);
@@ -67,6 +68,7 @@ export class AuthService {
 		const auth = await this._firebase.auth();
 		if (auth) {
 			const { signOut } = await import('firebase/auth');
+			await Promise.all([...this.stores].map((store) => store.flush()));
 			await signOut(auth);
 		}
 	}
@@ -83,10 +85,18 @@ export class AuthService {
 
 		const { deleteUser, GoogleAuthProvider, reauthenticateWithPopup } = await import('firebase/auth');
 		if (!user.isAnonymous) await reauthenticateWithPopup(user, new GoogleAuthProvider());
-		await this._account.deleteData(user.uid);
-		await deleteUser(user);
-		localStorage.removeItem(PRACTICE_STORAGE_KEY);
-		localStorage.removeItem(READING_STORAGE_KEY);
+		try {
+			// nothing may be on its way to the server when its data is deleted
+			await Promise.all([...this.stores].map((store) => store.close()));
+			await this._account.deleteData(user.uid);
+			for (const store of this.stores) store.forget(user.uid);
+			await deleteUser(user);
+		} catch (error) {
+			for (const store of this.stores) store.open();
+			throw error;
+		}
+		for (const key of [PRACTICE_STORAGE_KEY, PRACTICE_STORAGE_KEY + '_sync', `${PRACTICE_STORAGE_KEY}_left_${user.uid}`]) localStorage.removeItem(key);
+		for (const key of [READING_STORAGE_KEY, READING_STORAGE_KEY + '_sync', `${READING_STORAGE_KEY}_left_${user.uid}`]) localStorage.removeItem(key);
 	}
 
 	private async _restore(): Promise<void> {

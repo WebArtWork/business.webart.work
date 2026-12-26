@@ -1,6 +1,7 @@
 import { inject, Service } from '@angular/core';
 import type { User } from 'firebase/auth';
 import { FirebaseService } from '../firebase/firebase.service';
+import { deleteSharedData } from './shared-data';
 
 /** Subcollections of `users/{uid}`; see firestore.rules. */
 const USER_COLLECTIONS = ['progress'];
@@ -39,10 +40,7 @@ export class AccountService {
 		}
 	}
 
-	/**
-	 * Deletes everything stored for the user: saved games, rating history, progress and the
-	 * profile document. Subcollections go first; Firestore does not delete them with their parent.
-	 */
+	/** Deletes everything stored for the user, in this app and in every other app of the shared account. */
 	async deleteData(uid: string): Promise<void> {
 		const db = await this._firebase.firestore();
 		if (!db) throw new Error('Firestore is only available in the browser.');
@@ -57,6 +55,10 @@ export class AccountService {
 			}
 		};
 		for (const source of groups) await remove((await getDocs(source)).docs);
+		const user = (await this._firebase.auth())?.currentUser;
+		// the rules compare it as it is, and classes keep it in lower case
+		const email = user?.emailVerified && user.email === user.email?.toLowerCase() ? user.email : null;
+		await deleteSharedData(db, uid, email ?? undefined);
 		await deleteDoc(doc(db, 'users', uid));
 	}
 }
