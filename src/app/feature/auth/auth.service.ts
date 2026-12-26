@@ -1,6 +1,7 @@
 import { computed, inject, Service, signal } from '@angular/core';
 import type { Auth, User } from 'firebase/auth';
 import { AccountService } from '../account/account.service';
+import type { SyncedStore } from '../account/synced-store';
 import { FirebaseService } from '../firebase/firebase.service';
 import { PRACTICE_STORAGE_KEY } from '../practice/practice-score';
 import { READING_STORAGE_KEY } from '../reading/reading.model';
@@ -23,7 +24,7 @@ export class AuthService {
 	readonly isGuest = computed(() => this.user()?.isAnonymous === true);
 
 	/** The progress kept in this browser; each store adds itself. */
-	readonly stores = new Set<{ flush(): Promise<void>; forget(uid: string): void }>();
+	readonly stores = new Set<Pick<SyncedStore<unknown, unknown>, 'flush' | 'close' | 'open' | 'forget'>>();
 
 	private _ready: Promise<void> | null = null;
 
@@ -84,11 +85,16 @@ export class AuthService {
 
 		const { deleteUser, GoogleAuthProvider, reauthenticateWithPopup } = await import('firebase/auth');
 		if (!user.isAnonymous) await reauthenticateWithPopup(user, new GoogleAuthProvider());
-		// nothing may be on its way to the server when its data is deleted
-		await Promise.all([...this.stores].map((store) => store.flush()));
-		await this._account.deleteData(user.uid);
-		for (const store of this.stores) store.forget(user.uid);
-		await deleteUser(user);
+		try {
+			// nothing may be on its way to the server when its data is deleted
+			await Promise.all([...this.stores].map((store) => store.close()));
+			await this._account.deleteData(user.uid);
+			for (const store of this.stores) store.forget(user.uid);
+			await deleteUser(user);
+		} catch (error) {
+			for (const store of this.stores) store.open();
+			throw error;
+		}
 		for (const key of [PRACTICE_STORAGE_KEY, PRACTICE_STORAGE_KEY + '_sync', `${PRACTICE_STORAGE_KEY}_left_${user.uid}`]) localStorage.removeItem(key);
 		for (const key of [READING_STORAGE_KEY, READING_STORAGE_KEY + '_sync', `${READING_STORAGE_KEY}_left_${user.uid}`]) localStorage.removeItem(key);
 	}
