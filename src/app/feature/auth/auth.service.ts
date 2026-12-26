@@ -22,6 +22,9 @@ export class AuthService {
 	/** A guest: signed in, but not with Google yet. */
 	readonly isGuest = computed(() => this.user()?.isAnonymous === true);
 
+	/** The progress kept in this browser; each store adds itself. */
+	readonly stores = new Set<{ flush(): Promise<void>; forget(uid: string): void }>();
+
 	private _ready: Promise<void> | null = null;
 
 	/** Resolves with the current user once Firebase has checked the saved session, or created a guest. */
@@ -64,6 +67,7 @@ export class AuthService {
 		const auth = await this._firebase.auth();
 		if (auth) {
 			const { signOut } = await import('firebase/auth');
+			await Promise.all([...this.stores].map((store) => store.flush()));
 			await signOut(auth);
 		}
 	}
@@ -80,10 +84,13 @@ export class AuthService {
 
 		const { deleteUser, GoogleAuthProvider, reauthenticateWithPopup } = await import('firebase/auth');
 		if (!user.isAnonymous) await reauthenticateWithPopup(user, new GoogleAuthProvider());
+		// nothing may be on its way to the server when its data is deleted
+		await Promise.all([...this.stores].map((store) => store.flush()));
 		await this._account.deleteData(user.uid);
+		for (const store of this.stores) store.forget(user.uid);
 		await deleteUser(user);
-		localStorage.removeItem(PRACTICE_STORAGE_KEY);
-		localStorage.removeItem(READING_STORAGE_KEY);
+		for (const key of [PRACTICE_STORAGE_KEY, PRACTICE_STORAGE_KEY + '_sync', `${PRACTICE_STORAGE_KEY}_left_${user.uid}`]) localStorage.removeItem(key);
+		for (const key of [READING_STORAGE_KEY, READING_STORAGE_KEY + '_sync', `${READING_STORAGE_KEY}_left_${user.uid}`]) localStorage.removeItem(key);
 	}
 
 	private async _restore(): Promise<void> {
