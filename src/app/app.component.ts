@@ -1,5 +1,5 @@
-import { NgOptimizedImage } from '@angular/common';
-import { afterNextRender, Component, computed, inject } from '@angular/core';
+import { DOCUMENT, NgOptimizedImage } from '@angular/common';
+import { afterNextRender, Component, computed, effect, inject } from '@angular/core';
 import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
 import { Meta } from '@angular/platform-browser';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
@@ -12,6 +12,7 @@ import { companyProfile } from './feature/company/company.data';
 import { AuthService, userPhoto } from './feature/auth/auth.service';
 import { ReadingProgressService } from './feature/reading/reading-progress.service';
 import { PracticeProgressService } from './feature/practice/practice-progress.service';
+import { I18nService } from './feature/i18n/i18n.service';
 import { TPipe } from './feature/i18n/t.pipe';
 import { LoadingService } from './feature/loading/loading.service';
 import { SplashComponent } from './components/splash/splash.component';
@@ -48,7 +49,7 @@ const PAGE_NAMES: Record<string, string> = {
 			<a
 				class="sr-only-focusable fixed left-4 top-4 z-50 rounded-lg bg-brand p-3 text-brand-fg"
 				href="#main"
-				>Skip to content</a
+				>{{ 'Skip to content' | t }}</a
 			>
 			<header class="border-b border-line">
 				<div
@@ -58,11 +59,11 @@ const PAGE_NAMES: Record<string, string> = {
 						<a
 							class="flex min-h-11 min-w-11 shrink-0 items-center gap-3 text-xl font-semibold tracking-tight"
 							routerLink="/"
-							aria-label="Business home"
+							[attr.aria-label]="'Business home' | t"
 						>
-							<img ngSrc="/logo.png" width="40" height="40" priority alt="" /><span
+							<img ngSrc="/logo.png" width="40" height="40" class="rounded-lg" priority alt="" /><span
 								class="max-md:hidden"
-								>Business</span
+								>{{ 'Business' | t }}</span
 							>
 						</a>
 						<!-- on phones the page name takes the place of the menu, which sits in the bottom bar -->
@@ -71,7 +72,7 @@ const PAGE_NAMES: Record<string, string> = {
 							>{{ pageName() | t }}</span
 						>
 					</div>
-					<nav class="hidden gap-5 text-sm md:flex" aria-label="Main navigation">
+					<nav class="hidden gap-5 text-sm md:flex" [attr.aria-label]="'Main navigation' | t">
 						@for (link of links; track link.path) {
 							<a
 								class="inline-flex min-h-11 min-w-11 items-center"
@@ -196,9 +197,9 @@ const PAGE_NAMES: Record<string, string> = {
 			<!-- the menu of the phone, as a bar at the bottom of the screen -->
 			<nav
 				class="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] md:hidden"
-				aria-label="Main navigation"
+				[attr.aria-label]="'Main navigation' | t"
 			>
-				<ul class="mx-auto grid max-w-md grid-cols-4">
+				<ul class="mx-auto grid max-w-md grid-cols-3">
 					@for (link of links; track link.path) {
 						<li>
 							<a
@@ -207,8 +208,7 @@ const PAGE_NAMES: Record<string, string> = {
 								[attr.aria-current]="isActive(link.path) ? 'page' : null"
 							>
 								<app-icon [name]="link.icon" />
-								<!-- on a very narrow phone the name does not fit, so only the icon shows -->
-								<span class="max-[339px]:sr-only">{{ link.label | t }}</span>
+								<span>{{ link.label | t }}</span>
 							</a>
 						</li>
 					}
@@ -267,21 +267,18 @@ export class App {
 		// the spinner stays until the session and the saved results are restored
 		afterNextRender(() => void this._auth.whenReady().finally(() => loading.bootDone()));
 		inject(CanonicalService).initialize();
+		const document = inject(DOCUMENT);
+		const i18n = inject(I18nService);
+		effect(() => {
+			const locale = i18n.languages.find(({ code }) => code === i18n.language());
+			document.documentElement.lang = locale?.htmlLang ?? companyProfile.lang;
+		});
 		const meta = inject(Meta);
 		const router = inject(Router);
 		const update = (url: string) => {
-			const path = url.split(/[?#]/)[0];
-			const image = companyProfile.pageSeo?.[path]?.image ?? companyProfile.defaultSeo.image;
-			const label = image.includes('practice')
-				? 'Business practice'
-				: image.includes('theory')
-					? 'Business theories'
-					: image.includes('privacy')
-						? 'Privacy'
-						: image.includes('licenses')
-							? 'Licenses and credits'
-							: 'Learn to build and manage companies';
-			const alt = 'Business: ' + label;
+			const path = url.split(/[?#]/)[0].replace(/\/$/, '') || '/';
+			const section = '/' + path.split('/')[1];
+			const alt = companyProfile.pageSeo[section]?.title ?? companyProfile.title;
 			meta.updateTag({ property: 'og:image:alt', content: alt });
 			meta.updateTag({ name: 'twitter:image:alt', content: alt });
 			meta.updateTag({

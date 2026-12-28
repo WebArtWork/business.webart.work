@@ -1,1017 +1,1021 @@
 {
 	"_id": "",
-	"name": "Business",
-	"title": "Business | Learn to build and manage companies",
-	"description": "Learn the theories behind strategy, startups, marketing, finance and leadership, then prove what you know in practice.",
+	"name": "Бізнес",
+	"title": "Бізнес | Навчіться будувати бізнес",
+	"description": "Вивчайте стратегію, маркетинг, фінанси й лідерство українською та англійською. Закріплюйте уроки практичними завданнями.",
 	"image": "https://business.webart.work/seo/dashboard.jpg",
 	"siteUrl": "https://business.webart.work",
 	"defaultSeo": {
 		"image": "/seo/dashboard.jpg",
-		"title": "Business | Learn to build and manage companies",
-		"description": "Learn the theories behind strategy, startups, marketing, finance and leadership, then prove what you know in practice.",
-		"author": "Business"
+		"title": "Бізнес | Навчіться будувати бізнес",
+		"description": "Вивчайте стратегію, маркетинг, фінанси й лідерство українською та англійською. Закріплюйте уроки практичними завданнями.",
+		"author": "Бізнес"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "Business | Learn to build and manage companies",
-			"description": "Learn the theories behind strategy, startups, marketing, finance and leadership, then prove what you know in practice.",
+			"title": "Бізнес | Навчіться будувати бізнес",
+			"description": "Вивчайте стратегію, маркетинг, фінанси й лідерство українською та англійською. Закріплюйте уроки практичними завданнями.",
 			"image": "/seo/dashboard.jpg"
 		},
 		"/theories": {
-			"title": "Business theories",
-			"description": "Business theories and frameworks in English and Ukrainian, each with a short and a detailed version: strategy, startups, marketing, finance, operations and leadership.",
+			"title": "Теорія бізнесу",
+			"description": "Короткі й докладні уроки зі стратегії, маркетингу, фінансів, операцій і лідерства.",
 			"image": "/seo/theory.jpg"
 		},
 		"/practices": {
-			"title": "Business practice",
-			"description": "Practice sets for every business theory, in English and Ukrainian: checked questions and written tasks on real business cases.",
+			"title": "Бізнес-практика",
+			"description": "Перевіряйте знання у вправах і розбирайте бізнес-кейси зі зразками відповідей.",
 			"image": "/seo/practice.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy",
-			"description": "How Business handles practice answers and browsing data. Learn business theory without an account.",
+			"title": "Конфіденційність",
+			"description": "Як платформа обробляє дані облікового запису, налаштування та результати вправ.",
 			"image": "/seo/privacy.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licensing and credits for the Business learning platform.",
+			"title": "Ліцензії та подяки",
+			"description": "Відомості про ліцензії та авторів навчальної платформи Бізнес.",
 			"image": "/seo/licenses.jpg"
 		},
 		"/glossary": {
-			"title": "Business glossary",
-			"description": "Business terms explained in everyday language, in English and Ukrainian.",
+			"title": "Бізнес-словник",
+			"description": "Знаходьте прості пояснення бізнес-термінів українською та англійською.",
 			"image": "/seo/glossary.jpg"
 		},
-		"/theories/porters-five-forces": {
-			"title": "Porter’s Five Forces",
-			"description": "Porter’s Five Forces explains why some industries stay profitable and others do not.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/porters-generic-strategies": {
-			"title": "Porter’s Generic Strategies",
-			"description": "A company earns above-average returns only by choosing a clear basis of advantage.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/value-chain-analysis": {
-			"title": "Value Chain Analysis",
-			"description": "Value chain analysis breaks a company into the separate activities it performs, from receiving inputs to after-sales service, to see which ones create value…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/swot-analysis": {
-			"title": "SWOT Analysis",
-			"description": "SWOT sorts what a business knows about itself into internal strengths and weaknesses and external opportunities and threats, so that a plan can rest on both.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/pestel-analysis": {
-			"title": "PESTEL Analysis",
-			"description": "PESTEL scans six kinds of change in the wider environment (political, economic, social, technological, environmental and legal) that no single company…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/resource-based-view": {
-			"title": "Resource-Based View (RBV)",
-			"description": "The resource-based view explains lasting profit by what a firm owns and knows rather than by the industry it is in.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/vrio-framework": {
-			"title": "VRIO Framework",
-			"description": "VRIO runs a resource through four questions in order: is it valuable, rare, costly to imitate, and is the company organised to exploit it?",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/core-competencies-theory": {
-			"title": "Core Competencies Theory",
-			"description": "A core competence is a combination of skills and technologies, built up across a company over years, that feeds several product lines at once and is hard for…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/blue-ocean-strategy": {
-			"title": "Blue Ocean Strategy",
-			"description": "Blue Ocean Strategy argues that the most profitable growth comes from creating uncontested market space rather than beating rivals in a crowded one.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/ansoff-matrix": {
-			"title": "Ansoff Matrix",
-			"description": "The Ansoff Matrix sorts growth options by two questions, whether the product is existing or new and whether the market is existing or new, which gives four…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/bcg-growth-share-matrix": {
-			"title": "BCG Growth-Share Matrix",
-			"description": "The BCG matrix places each product line or business unit on two axes, market growth and market share relative to the largest rival, to show which ones…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/ge-mckinsey-nine-box-matrix": {
-			"title": "GE-McKinsey Nine-Box Matrix",
-			"description": "The GE-McKinsey matrix ranks business units on industry attractiveness and competitive strength, each built from several weighted factors and rated high…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/game-theory-in-business": {
-			"title": "Game Theory in Business",
-			"description": "Game theory treats business decisions as moves in a game, where your result depends on what competitors, partners or customers choose in response.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/first-mover-advantage": {
-			"title": "First-Mover Advantage",
-			"description": "Entering a market first pays off only when the head start lets a company lock up something that later rivals cannot easily get.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/economic-moats": {
-			"title": "Economic Moats",
-			"description": "An economic moat is a durable structural advantage that stops competitors from eroding a company's high returns, the way a moat protects a castle.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/disruptive-innovation-theory": {
-			"title": "Disruptive Innovation Theory",
-			"description": "Disruptive innovation explains how small entrants with simpler, cheaper offerings can topple strong incumbents.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/diffusion-of-innovations": {
-			"title": "Diffusion of Innovations",
-			"description": "Diffusion of Innovations describes how a new idea or product spreads through a population over time, from a small group of venturesome innovators to cautious…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/crossing-the-chasm": {
-			"title": "Crossing the Chasm",
-			"description": "Crossing the Chasm argues that technology products stall in a gap between enthusiastic early adopters and the pragmatic early majority, because the two groups…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/lean-startup": {
-			"title": "Lean Startup (Build–Measure–Learn)",
-			"description": "The Lean Startup treats a new venture as a series of experiments.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/minimum-viable-product": {
-			"title": "Minimum Viable Product (MVP)",
-			"description": "A minimum viable product is the smallest thing you can put in front of real customers to test whether they want what you plan to build.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/product-market-fit": {
-			"title": "Product-Market Fit",
-			"description": "Product-market fit is the point at which a product satisfies a strong demand in a market large enough to support the business, so customers keep using it, pay…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/jobs-to-be-done": {
-			"title": "Jobs to Be Done (JTBD)",
-			"description": "Jobs to Be Done says customers do not buy products; they \"hire\" them to make progress in a specific situation, and they \"fire\" them when something does the…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/customer-development-model": {
-			"title": "Customer Development Model",
-			"description": "The Customer Development Model says a startup needs a process for finding and proving its customers that runs alongside product development.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/business-model-canvas": {
-			"title": "Business Model Canvas",
-			"description": "The Business Model Canvas fits an entire business model onto one page of nine building blocks, from customers and value to costs and revenue.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/lean-canvas": {
-			"title": "Lean Canvas",
-			"description": "The Lean Canvas adapts the Business Model Canvas for startups by putting the problem, the solution, key metrics and an unfair advantage where partners…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/value-proposition-canvas": {
-			"title": "Value Proposition Canvas",
-			"description": "The Value Proposition Canvas checks whether what you offer matches what a specific customer is trying to get done, what annoys them and what they hope for.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/effectuation-theory": {
-			"title": "Effectuation Theory",
-			"description": "Effectuation describes how expert entrepreneurs act when the future cannot be forecast.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/innovators-dilemma": {
-			"title": "Innovator's Dilemma",
-			"description": "The Innovator's Dilemma explains why well-run market leaders lose to weaker newcomers.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/hype-cycle": {
-			"title": "Hype Cycle",
-			"description": "The Hype Cycle describes how expectations around a new technology usually rise to an inflated peak, crash into disappointment and only later settle at a…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/network-effects": {
-			"title": "Network Effects",
-			"description": "A network effect exists when a product becomes more valuable to each user as more people use it, as with a phone network or a messaging app.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/two-sided-multi-sided-markets": {
-			"title": "Two-Sided / Multi-Sided Markets",
-			"description": "A two-sided market serves two distinct groups that need each other, such as buyers and sellers or diners and restaurants, through one intermediary.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/platform-business-model": {
-			"title": "Platform Business Model",
-			"description": "A platform business creates value by enabling exchanges between outside producers and consumers rather than by making and selling products itself.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/economies-of-scale": {
-			"title": "Economies of Scale",
-			"description": "Economies of scale mean that the average cost of each unit falls as a business produces more, mainly because fixed costs are spread over more units and larger…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/economies-of-scope": {
-			"title": "Economies of Scope",
-			"description": "Economies of scope arise when producing two or more products together costs less than producing each one separately, because they share inputs such as staff…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/long-tail-theory": {
-			"title": "Long Tail Theory",
-			"description": "Long Tail Theory holds that when storage and distribution become almost free, the many niche products that each sell rarely can together match or exceed the…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/flywheel-effect": {
-			"title": "Flywheel Effect",
-			"description": "The Flywheel Effect says that lasting growth comes from a loop of connected actions that feed each other, so each push makes the next one easier, rather than…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/winner-takes-all-markets": {
-			"title": "Winner-Takes-All Markets",
-			"description": "In a winner-takes-all market, a small lead turns into a dominant share because the leader's advantages feed on themselves, so one firm captures most of the…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/switching-costs-and-lock-in": {
-			"title": "Switching Costs & Lock-In",
-			"description": "Customers often stay with a supplier not because it is the best option but because leaving would cost them money, time, data or relationships.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/aggregation-theory": {
-			"title": "Aggregation Theory",
-			"description": "On the internet, power moves from the companies that control scarce supply to the companies that control demand, because distribution has become nearly free.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/marketing-mix": {
-			"title": "Marketing Mix (4Ps / 7Ps)",
-			"description": "The marketing mix lists the decisions a company controls when it takes an offer to market.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/stp": {
-			"title": "STP (Segmentation, Targeting, Positioning)",
-			"description": "STP turns \"everyone could buy this\" into a deliberate choice of whom to serve and how to be seen by them.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/customer-lifetime-value": {
-			"title": "Customer Lifetime Value (CLV/LTV)",
-			"description": "Customer lifetime value estimates the total profit a customer brings over the whole relationship, not just the first purchase.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/aarrr-pirate-metrics": {
-			"title": "AARRR Pirate Metrics",
-			"description": "AARRR breaks a startup's growth into five stages: Acquisition, Activation, Retention, Referral and Revenue, each measured with one or two numbers.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/aida-model": {
-			"title": "AIDA Model",
-			"description": "AIDA describes the mental steps a buyer goes through before acting on a message: Attention, Interest, Desire and Action.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/customer-journey-mapping": {
-			"title": "Customer Journey Mapping",
-			"description": "A customer journey map lays out, stage by stage, what a customer does, thinks and feels from first noticing a need to buying, using and recommending.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/brand-equity-model": {
-			"title": "Brand Equity Model",
-			"description": "Brand equity is the extra value a product earns because of its name.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/positioning-theory": {
-			"title": "Positioning Theory",
-			"description": "Positioning theory says the battle for customers is fought in their minds, not in the product.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/freemium-model": {
-			"title": "Freemium Model",
-			"description": "Freemium gives a basic product away for free to a large audience and earns money from the small share of users who pay for premium features or higher limits.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/pricing-strategy-theories": {
-			"title": "Pricing Strategy Theories (Value-Based, Cost-Plus, Penetration, Skimming)",
-			"description": "A price can be anchored in what the product costs to make, in what customers believe it is worth, or in a deliberate plan to win the market quickly or to…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/price-elasticity-of-demand": {
-			"title": "Price Elasticity of Demand",
-			"description": "Price elasticity of demand measures how much the quantity customers buy changes when the price changes.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/market-sizing": {
-			"title": "Market Sizing (TAM, SAM, SOM)",
-			"description": "Market sizing estimates how much revenue a product could earn in three nested layers.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/sales-funnel": {
-			"title": "Sales Funnel",
-			"description": "A sales funnel tracks how prospects move from first contact to paying customer through stages such as lead, qualified lead, proposal and closed deal, with…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/customer-acquisition-cost": {
-			"title": "Customer Acquisition Cost (CAC)",
-			"description": "Customer acquisition cost (CAC) is the total sales and marketing spend needed to win one new paying customer, including salaries, tools and agency fees, not…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/negotiation-and-batna": {
-			"title": "Negotiation and BATNA",
-			"description": "Your BATNA, the best alternative to a negotiated agreement, is what you will do if this deal fails, and it decides your real bargaining power.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/supply-and-demand": {
-			"title": "Supply and Demand",
-			"description": "Supply and demand explains how market prices form.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/unit-economics": {
-			"title": "Unit Economics",
-			"description": "Unit economics checks whether a business makes or loses money on a single unit, such as one order, one subscriber or one customer, before fixed overhead.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/break-even-analysis": {
-			"title": "Break-Even Analysis",
-			"description": "Break-even analysis finds the sales volume at which revenue exactly covers all costs, so the business makes neither profit nor loss.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/opportunity-cost": {
-			"title": "Opportunity Cost",
-			"description": "Opportunity cost is the value of the best option you give up when you choose another, and it is a real cost even though it never appears on an invoice or in…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/sunk-cost-fallacy": {
-			"title": "Sunk Cost Fallacy",
-			"description": "The sunk cost fallacy is the habit of continuing a project because of the money, time or effort already spent, even when its future costs outweigh its future…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/transaction-cost-economics": {
-			"title": "Transaction Cost Economics",
-			"description": "Transaction cost economics asks why some work is bought on the market while other work is done inside the firm, and answers that every deal carries costs of…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/agency-theory": {
-			"title": "Agency Theory",
-			"description": "Agency theory studies what goes wrong when one party, the principal, hires another, the agent, to act on its behalf.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/time-value-of-money": {
-			"title": "Time Value of Money",
-			"description": "A dollar received today is worth more than the same dollar received next year, because today's dollar can be invested, earns a return and carries no risk of…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/return-on-investment": {
-			"title": "Return on Investment (ROI)",
-			"description": "Return on investment measures how much profit an investment produced relative to what it cost: ROI = (gain − cost) / cost.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/cash-flow-cycle": {
-			"title": "Cash Flow Cycle",
-			"description": "The cash flow cycle, or cash conversion cycle, counts the days between paying suppliers and collecting cash from customers.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/marginal-cost-and-marginal-revenue": {
-			"title": "Marginal Cost and Marginal Revenue",
-			"description": "Profit is maximised by producing up to the point where the revenue from one more unit, marginal revenue, equals the cost of that unit, marginal cost.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/pareto-principle": {
-			"title": "Pareto Principle (80/20 Rule)",
-			"description": "In many business data sets a small share of causes produces most of the results.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/financial-statements": {
-			"title": "Financial Statements",
-			"description": "Three financial statements describe a business from three angles.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/budgeting-and-forecasting": {
-			"title": "Budgeting and Forecasting",
-			"description": "A budget is the plan of revenue, costs and cash a business commits to for a period; a forecast is its current best estimate of what will actually happen.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/theory-of-constraints": {
-			"title": "Theory of Constraints",
-			"description": "Every system has one constraint, a bottleneck that limits how much it can produce, and an hour lost there is an hour lost for the whole business.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/lean-management": {
-			"title": "Lean Management",
-			"description": "Lean management organises work around what the customer actually pays for and treats everything else, waiting, rework, extra movement, piles of stock, as…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/six-sigma": {
-			"title": "Six Sigma",
-			"description": "Six Sigma cuts defects by attacking variation: if a process is consistent enough, almost every output lands within what the customer accepts.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/kaizen": {
-			"title": "Kaizen (Continuous Improvement)",
-			"description": "Kaizen means improving a little every day, with everyone involved, instead of waiting for one big transformation.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/just-in-time": {
-			"title": "Just-in-Time (JIT)",
-			"description": "Just-in-Time means making and moving only what is needed, when it is needed and in the amount needed, so materials arrive just before use instead of sitting…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/okrs": {
-			"title": "OKRs (Objectives and Key Results)",
-			"description": "OKRs pair an inspiring objective with two to five measurable key results, so a team agrees both on where it is going and on how it will know it got there.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/balanced-scorecard": {
-			"title": "Balanced Scorecard",
-			"description": "The Balanced Scorecard judges a strategy through four linked perspectives, financial, customer, internal processes and learning and growth, instead of profit…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/pdca-cycle": {
-			"title": "PDCA Cycle (Plan–Do–Check–Act)",
-			"description": "The PDCA cycle improves a process by treating every change as a small experiment.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/eisenhower-matrix": {
-			"title": "Eisenhower Matrix",
-			"description": "The Eisenhower Matrix sorts tasks by two separate questions, is it important and is it urgent, because a deadline makes a task loud without making it valuable.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/maslows-hierarchy-of-needs": {
-			"title": "Maslow's Hierarchy of Needs",
-			"description": "Maslow's hierarchy holds that people are driven by needs in a rough order.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/herzbergs-two-factor-theory": {
-			"title": "Herzberg's Two-Factor Theory",
-			"description": "Herzberg's two-factor theory says job satisfaction and dissatisfaction are not opposite ends of one scale.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/mcgregors-theory-x-and-theory-y": {
-			"title": "McGregor's Theory X and Theory Y",
-			"description": "McGregor's Theory X and Theory Y describe two sets of beliefs managers hold about people.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/situational-leadership": {
-			"title": "Situational Leadership",
-			"description": "Situational Leadership says there is no single best leadership style.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/transformational-leadership": {
-			"title": "Transformational Leadership",
-			"description": "Transformational leadership raises people's commitment beyond a deal of pay for effort by giving them a purpose they believe in, challenging them to think…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/tuckmans-stages-of-team-development": {
-			"title": "Tuckman's Stages of Team Development",
-			"description": "Tuckman's model says new teams typically pass through forming, storming, norming and performing, with adjourning added later for when the group breaks up.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/kotters-8-step-change-model": {
-			"title": "Kotter's 8-Step Change Model",
-			"description": "Kotter's 8-step model explains why large organizational changes stall and lays out the sequence that makes them stick.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/organizational-culture-model": {
-			"title": "Organizational Culture Model (Schein)",
-			"description": "Schein's model describes organizational culture in three layers.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/stakeholder-theory": {
-			"title": "Stakeholder Theory",
-			"description": "Stakeholder theory holds that a company creates value through relationships with everyone who can affect or is affected by it.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/peter-principle": {
-			"title": "Peter Principle",
-			"description": "The Peter Principle says that in a hierarchy people tend to be promoted until they reach a job they cannot do well, and then they stay there.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/structured-hiring": {
-			"title": "Structured Hiring",
-			"description": "Structured hiring replaces gut feeling in recruitment with a fixed process.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/bounded-rationality": {
-			"title": "Bounded Rationality",
-			"description": "Bounded rationality is Herbert Simon's observation that people decide with limited information, limited time and limited mental capacity, so they look for an…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/prospect-theory": {
-			"title": "Prospect Theory",
-			"description": "Prospect theory describes how people actually choose under risk.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/loss-aversion": {
-			"title": "Loss Aversion",
-			"description": "Loss aversion is the tendency to feel the pain of losing something more strongly than the pleasure of gaining the same thing, often by a factor of about two…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/anchoring-effect": {
-			"title": "Anchoring Effect",
-			"description": "The anchoring effect is the pull that the first number people see exerts on their later estimates, even when that number is irrelevant.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/nudge-theory": {
-			"title": "Nudge Theory",
-			"description": "Nudge theory says you can steer people toward better choices by changing how options are presented, without banning anything or changing prices much.",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/decision-matrix": {
-			"title": "Decision Matrix",
-			"description": "A decision matrix scores several options against weighted criteria in a table, so a complex choice becomes a set of smaller judgments that can be seen and…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/second-order-thinking": {
-			"title": "Second-Order Thinking",
-			"description": "Second-order thinking means asking \"and then what?\" after the obvious result of a decision, tracing how customers, competitors, employees and the system will…",
-			"image": "/seo/theory.jpg"
-		},
-		"/theories/first-principles-thinking": {
-			"title": "First Principles Thinking",
-			"description": "First principles thinking breaks a problem down to the facts that are known to be true, such as physical limits, material costs or a customer's basic need…",
-			"image": "/seo/theory.jpg"
-		},
 		"/sign-in": {
+			"title": "Увійти",
+			"description": "Увійдіть, щоб зберігати навчальний прогрес і результати вправ.",
 			"image": "/seo/sign-in.jpg",
-			"title": "Sign in",
 			"robots": "noindex, nofollow"
 		},
 		"/profile": {
+			"title": "Ваш профіль",
+			"description": "Переглядайте навчальний прогрес і керуйте налаштуваннями.",
 			"image": "/seo/profile.jpg",
-			"title": "Your learning profile",
 			"robots": "noindex, nofollow"
 		},
+		"/theories/porters-five-forces": {
+			"title": "П’ять сил Портера",
+			"description": "П’ять сил Портера пояснюють, чому одні галузі залишаються прибутковими, а інші ні.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/porters-generic-strategies": {
+			"title": "Загальні конкурентні стратегії Портера",
+			"description": "Компанія отримує прибутковість, вищу за середню, лише тоді, коли обирає чітку основу переваги.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/value-chain-analysis": {
+			"title": "Аналіз ланцюга створення вартості",
+			"description": "Аналіз ланцюга створення вартості (value chain) розкладає компанію на окремі види діяльності, від отримання сировини до післяпродажного сервісу, щоб побачити…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/swot-analysis": {
+			"title": "SWOT-аналіз",
+			"description": "SWOT-аналіз розкладає все, що бізнес знає про себе, на внутрішні сильні й слабкі сторони та зовнішні можливості й загрози, щоб план спирався і на те, і на інше.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/pestel-analysis": {
+			"title": "PESTEL-аналіз",
+			"description": "PESTEL-аналіз відстежує шість видів змін у широкому середовищі (політичні, економічні, соціальні, технологічні, екологічні та правові), які жодна компанія не…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/resource-based-view": {
+			"title": "Ресурсний підхід (RBV)",
+			"description": "Ресурсний підхід (resource-based view) пояснює стійкий прибуток тим, чим фірма володіє і що вміє, а не галуззю, у якій вона працює.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/vrio-framework": {
+			"title": "Модель VRIO",
+			"description": "Модель VRIO перевіряє ресурс чотирма послідовними запитаннями.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/core-competencies-theory": {
+			"title": "Теорія ключових компетенцій",
+			"description": "Ключова компетенція (core competence) це поєднання навичок і технологій, накопичене в компанії за роки, яке живить одразу кілька продуктових ліній і яке…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/blue-ocean-strategy": {
+			"title": "Стратегія блакитного океану",
+			"description": "Стратегія блакитного океану стверджує, що найприбутковіше зростання дає створення ринкового простору без конкуренції, а не боротьба із суперниками на…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/ansoff-matrix": {
+			"title": "Матриця Ансоффа",
+			"description": "Матриця Ансоффа розподіляє варіанти зростання за двома запитаннями.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/bcg-growth-share-matrix": {
+			"title": "Матриця зростання та частки ринку BCG",
+			"description": "Матриця BCG розміщує кожну продуктову лінію чи бізнес-підрозділ на двох осях, темп зростання ринку та частка ринку відносно найбільшого конкурента, щоб…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/ge-mckinsey-nine-box-matrix": {
+			"title": "Дев'ятиклітинкова матриця GE-McKinsey",
+			"description": "Матриця GE-McKinsey ранжує бізнес-підрозділи за привабливістю галузі й конкурентною силою, кожну з яких складають кілька зважених чинників з оцінкою «висока»…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/game-theory-in-business": {
+			"title": "Теорія ігор у бізнесі",
+			"description": "Теорія ігор розглядає бізнес-рішення як ходи в грі, де ваш результат залежить від того, як відповідають конкуренти, партнери чи клієнти.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/first-mover-advantage": {
+			"title": "Перевага першопрохідця",
+			"description": "Вихід на ринок першим окупається лише тоді, коли фора дозволяє закріпити те, чого пізніші конкуренти не зможуть легко отримати.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/economic-moats": {
+			"title": "Економічні захисні переваги",
+			"description": "Економічна захисна перевага (economic moat) це стійка структурна перевага, яка не дає конкурентам з’їсти високі прибутки компанії, як рів навколо замку не…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/disruptive-innovation-theory": {
+			"title": "Теорія підривних інновацій",
+			"description": "Теорія підривних інновацій (disruptive innovation) пояснює, як невеликі новачки з простішою й дешевшою пропозицією скидають сильних лідерів ринку.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/diffusion-of-innovations": {
+			"title": "Дифузія інновацій",
+			"description": "Дифузія інновацій (diffusion of innovations) описує, як нова ідея чи продукт поширюється серед людей із часом.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/crossing-the-chasm": {
+			"title": "Подолання прірви",
+			"description": "Теорія подолання прірви (crossing the chasm) стверджує, що технологічні продукти застрягають у розриві між захопленими ранніми послідовниками і прагматичною…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/lean-startup": {
+			"title": "Ощадливий стартап (Створити, виміряти, навчитися)",
+			"description": "Ощадливий стартап (lean startup) розглядає нову справу як серію експериментів.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/minimum-viable-product": {
+			"title": "Мінімально життєздатний продукт (MVP)",
+			"description": "Мінімально життєздатний продукт (minimum viable product, MVP) це найменше, що можна показати справжнім клієнтам, щоб перевірити, чи потрібне їм те, що ви…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/product-market-fit": {
+			"title": "Відповідність продукту ринку",
+			"description": "Відповідність продукту ринку (product-market fit) настає тоді, коли продукт задовольняє сильний попит на ринку, достатньо великому для бізнесу, тож клієнти…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/jobs-to-be-done": {
+			"title": "Теорія завдань клієнта (JTBD)",
+			"description": "Теорія завдань клієнта (Jobs to Be Done, JTBD) стверджує, що клієнти не купують продукти, а «наймають» їх, щоб просунутися вперед у конкретній ситуації, і…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/customer-development-model": {
+			"title": "Модель розвитку клієнтів",
+			"description": "Модель розвитку клієнтів (customer development) стверджує, що стартапу потрібен процес пошуку й підтвердження клієнтів, який іде паралельно з розробкою…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/business-model-canvas": {
+			"title": "Канва бізнес-моделі",
+			"description": "Канва бізнес-моделі (Business Model Canvas) вміщує всю бізнес-модель на одну сторінку з дев’яти блоків, від клієнтів і цінності до витрат і доходів.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/lean-canvas": {
+			"title": "Ощадлива канва",
+			"description": "Ощадлива канва (Lean Canvas) пристосовує канву бізнес-моделі для стартапів.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/value-proposition-canvas": {
+			"title": "Канва ціннісної пропозиції",
+			"description": "Канва ціннісної пропозиції (Value Proposition Canvas) перевіряє, чи відповідає ваша пропозиція тому, що конкретний клієнт намагається зробити, що його дратує…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/effectuation-theory": {
+			"title": "Теорія ефектуації",
+			"description": "Ефектуація (effectuation) описує, як досвідчені підприємці діють, коли майбутнє неможливо спрогнозувати.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/innovators-dilemma": {
+			"title": "Дилема інноватора",
+			"description": "Дилема інноватора (Innovator's Dilemma) пояснює, чому добре керовані лідери ринку програють слабшим новачкам.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/hype-cycle": {
+			"title": "Цикл ажіотажу",
+			"description": "Цикл ажіотажу (Hype Cycle) описує, як очікування від нової технології зазвичай злітають до роздутого піку, обвалюються в розчарування і лише згодом…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/network-effects": {
+			"title": "Мережеві ефекти",
+			"description": "Мережевий ефект (network effect) виникає, коли продукт стає ціннішим для кожного користувача в міру того, як ним користується більше людей, як-от телефонна…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/two-sided-multi-sided-markets": {
+			"title": "Двосторонні та багатосторонні ринки",
+			"description": "Двосторонній ринок (two-sided market) обслуговує через одного посередника дві різні групи, яким потрібні одна одній, наприклад покупців і продавців або…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/platform-business-model": {
+			"title": "Платформна бізнес-модель",
+			"description": "Платформний бізнес створює цінність, уможливлюючи обмін між зовнішніми виробниками та споживачами, а не виготовляючи й продаючи продукти самостійно.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/economies-of-scale": {
+			"title": "Економія на масштабі",
+			"description": "Економія на масштабі (economies of scale) означає, що середня собівартість одиниці падає, коли бізнес виробляє більше, головно тому, що постійні витрати…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/economies-of-scope": {
+			"title": "Економія на різноманітності",
+			"description": "Економія на різноманітності (economies of scope) виникає, коли виробляти два чи більше продукти разом дешевше, ніж кожен окремо, бо вони спільно…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/long-tail-theory": {
+			"title": "Теорія довгого хвоста",
+			"description": "Теорія довгого хвоста (Long Tail) стверджує, що коли зберігання й доставка стають майже безкоштовними, безліч нішевих товарів, кожен з яких продається рідко…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/flywheel-effect": {
+			"title": "Ефект маховика",
+			"description": "Ефект маховика (Flywheel Effect) стверджує, що стале зростання дає петля пов’язаних дій, які підживлюють одна одну, тож кожен поштовх полегшує наступний, а не…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/winner-takes-all-markets": {
+			"title": "Ринки, де переможець отримує майже все",
+			"description": "На ринку, де переможець отримує майже все (winner-takes-all), невелике лідерство перетворюється на домінування, бо переваги лідера живлять самі себе, тож одна…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/switching-costs-and-lock-in": {
+			"title": "Витрати на перехід та прив’язка до постачальника",
+			"description": "Клієнти часто залишаються з постачальником не тому, що він найкращий, а тому, що піти коштувало б їм грошей, часу, даних або стосунків.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/aggregation-theory": {
+			"title": "Теорія агрегаторів",
+			"description": "В інтернеті влада переходить від компаній, які контролюють дефіцитну пропозицію, до компаній, які контролюють попит, бо дистрибуція стала майже безкоштовною.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/marketing-mix": {
+			"title": "Маркетинговий комплекс (4P / 7P)",
+			"description": "Маркетинговий комплекс (marketing mix) перелічує рішення, які компанія контролює, виводячи пропозицію на ринок.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/stp": {
+			"title": "STP (сегментування, вибір цільового ринку, позиціювання)",
+			"description": "STP перетворює думку «це може купити будь-хто» на свідомий вибір, кого обслуговувати і як виглядати в їхніх очах.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/customer-lifetime-value": {
+			"title": "Пожиттєва цінність клієнта (CLV/LTV)",
+			"description": "Пожиттєва цінність клієнта (customer lifetime value, CLV) оцінює весь прибуток, який клієнт принесе за час стосунків, а не лише з першої покупки.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/aarrr-pirate-metrics": {
+			"title": "Метрики AARRR («піратська» воронка)",
+			"description": "AARRR розкладає зростання стартапу на п’ять етапів.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/aida-model": {
+			"title": "Модель AIDA",
+			"description": "AIDA описує психологічні кроки, які покупець проходить, перш ніж відреагувати на повідомлення.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/customer-journey-mapping": {
+			"title": "Картування шляху клієнта",
+			"description": "Карта шляху клієнта (customer journey map) показує етап за етапом, що клієнт робить, думає й відчуває від першого усвідомлення потреби до покупки…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/brand-equity-model": {
+			"title": "Модель капіталу бренду",
+			"description": "Капітал бренду (brand equity) це додаткова цінність, яку продукт отримує завдяки своїй назві.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/positioning-theory": {
+			"title": "Теорія позиціювання",
+			"description": "Теорія позиціювання стверджує, що боротьба за клієнтів відбувається в їхній свідомості, а не в продукті.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/freemium-model": {
+			"title": "Модель Freemium",
+			"description": "Freemium (від free і premium) роздає базовий продукт безкоштовно великій аудиторії й заробляє на невеликій частці користувачів, які платять за преміальні…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/pricing-strategy-theories": {
+			"title": "Стратегії ціноутворення (ціннісна, витратна, проникнення, «зняття вершків»)",
+			"description": "Ціну можна прив’язати до того, скільки коштує виробництво, до того, скільки продукт вартий в очах клієнтів, або до свідомого плану швидко захопити ринок чи…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/price-elasticity-of-demand": {
+			"title": "Цінова еластичність попиту",
+			"description": "Цінова еластичність попиту показує, наскільки змінюється кількість купленого товару, коли змінюється ціна.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/market-sizing": {
+			"title": "Оцінка розміру ринку (TAM, SAM, SOM)",
+			"description": "Оцінка розміру ринку показує, скільки виторгу може принести продукт, у трьох вкладених шарах.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/sales-funnel": {
+			"title": "Воронка продажів",
+			"description": "Воронка продажів відстежує, як потенційні клієнти проходять шлях від першого контакту до оплати через етапи на кшталт ліда, кваліфікованого ліда, комерційної…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/customer-acquisition-cost": {
+			"title": "Вартість залучення клієнта (CAC)",
+			"description": "Вартість залучення клієнта (CAC, customer acquisition cost) це всі витрати на продажі й маркетинг, потрібні, щоб здобути одного нового платного клієнта, разом…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/negotiation-and-batna": {
+			"title": "Переговори та BATNA",
+			"description": "BATNA (best alternative to a negotiated agreement), тобто найкраща альтернатива домовленості, це те, що ви зробите, якщо угода зірветься, і саме вона визначає…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/supply-and-demand": {
+			"title": "Попит і пропозиція",
+			"description": "Попит і пропозиція пояснюють, як формуються ринкові ціни.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/unit-economics": {
+			"title": "Юніт-економіка",
+			"description": "Юніт-економіка (unit economics) перевіряє, чи заробляє бізнес на одній одиниці, як-от одному замовленні, передплатнику чи клієнті, ще до постійних витрат.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/break-even-analysis": {
+			"title": "Аналіз точки беззбитковості",
+			"description": "Аналіз точки беззбитковості знаходить обсяг продажів, за якого виторг точно покриває всі витрати, тож бізнес не має ні прибутку, ні збитку.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/opportunity-cost": {
+			"title": "Альтернативна вартість",
+			"description": "Альтернативна вартість (opportunity cost) це цінність найкращого варіанта, від якого ви відмовляєтеся, обираючи інший, і це реальна витрата, хоча вона ніколи…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/sunk-cost-fallacy": {
+			"title": "Помилка неповернених витрат",
+			"description": "Помилка неповернених витрат (sunk cost fallacy) це звичка продовжувати проєкт через уже витрачені гроші, час чи зусилля, навіть коли майбутні витрати…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/transaction-cost-economics": {
+			"title": "Економіка трансакційних витрат",
+			"description": "Економіка трансакційних витрат пояснює, чому одну роботу купують на ринку, а іншу виконують усередині фірми.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/agency-theory": {
+			"title": "Агентська теорія",
+			"description": "Агентська теорія вивчає, що йде не так, коли одна сторона, принципал, наймає іншу, агента, діяти від свого імені.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/time-value-of-money": {
+			"title": "Часова вартість грошей",
+			"description": "Гривня, отримана сьогодні, коштує більше за ту саму гривню через рік: сьогоднішні гроші можна вкласти, вони приносять дохід і вже не ризикують не надійти.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/return-on-investment": {
+			"title": "Рентабельність інвестицій",
+			"description": "Рентабельність інвестицій (ROI) показує, скільки прибутку принесла інвестиція порівняно з її вартістю: ROI = (вигода − витрати) / витрати.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/cash-flow-cycle": {
+			"title": "Цикл руху грошових коштів",
+			"description": "Цикл руху грошових коштів (cash conversion cycle) рахує дні між оплатою постачальникам і отриманням грошей від клієнтів.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/marginal-cost-and-marginal-revenue": {
+			"title": "Граничні витрати та граничний дохід",
+			"description": "Прибуток найбільший тоді, коли виробництво доведено до точки, де дохід від ще однієї одиниці, граничний дохід (marginal revenue), дорівнює її витратам…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/pareto-principle": {
+			"title": "Принцип Парето (правило 80/20)",
+			"description": "У багатьох бізнесових даних невелика частка причин дає більшість результатів.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/financial-statements": {
+			"title": "Фінансова звітність",
+			"description": "Три фінансові звіти показують бізнес із трьох боків.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/budgeting-and-forecasting": {
+			"title": "Бюджетування та прогнозування",
+			"description": "Бюджет це план доходів, витрат і грошей, який бізнес бере на себе на певний період; прогноз (forecast) це поточна найкраща оцінка того, що відбудеться…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/theory-of-constraints": {
+			"title": "Теорія обмежень",
+			"description": "У кожній системі є одне обмеження, вузьке місце, яке визначає, скільки вона може виробити, і година, втрачена там, це година, втрачена для всього бізнесу.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/lean-management": {
+			"title": "Ощадливе управління",
+			"description": "Ощадливе управління (lean management) організовує роботу навколо того, за що клієнт справді платить, а все інше, як-от очікування, переробки, зайві…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/six-sigma": {
+			"title": "Шість сигм (Six Sigma)",
+			"description": "Шість сигм (Six Sigma) зменшує кількість дефектів, атакуючи мінливість.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/kaizen": {
+			"title": "Кайдзен (безперервне вдосконалення)",
+			"description": "Кайдзен (kaizen) означає вдосконалюватися потроху щодня за участі всіх, а не чекати однієї великої трансформації.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/just-in-time": {
+			"title": "Точно вчасно (Just-in-Time)",
+			"description": "«Точно вчасно» (Just-in-Time) означає виробляти й переміщувати лише те, що потрібно, тоді, коли потрібно, і в потрібній кількості, тож матеріали надходять…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/okrs": {
+			"title": "OKR (цілі та ключові результати)",
+			"description": "OKR поєднують надихаючу ціль із двома–п’ятьма вимірюваними ключовими результатами, тож команда домовляється і про напрям, і про те, як зрозуміє, що дійшла до…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/balanced-scorecard": {
+			"title": "Збалансована система показників",
+			"description": "Збалансована система показників (Balanced Scorecard) оцінює стратегію з чотирьох пов’язаних перспектив.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/pdca-cycle": {
+			"title": "Цикл PDCA (плануй – виконуй – перевіряй – дій)",
+			"description": "Цикл PDCA покращує процес, розглядаючи кожну зміну як невеликий експеримент.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/eisenhower-matrix": {
+			"title": "Матриця Ейзенхауера",
+			"description": "Матриця Ейзенхауера сортує справи за двома окремими питаннями: чи це важливо і чи це терміново, бо дедлайн робить завдання гучним, але не цінним.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/maslows-hierarchy-of-needs": {
+			"title": "Ієрархія потреб Маслоу",
+			"description": "Ієрархія Маслоу стверджує, що людей рухають потреби в приблизному порядку.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/herzbergs-two-factor-theory": {
+			"title": "Двофакторна теорія Герцберга",
+			"description": "Двофакторна теорія Герцберга стверджує, що задоволеність і незадоволеність роботою не є протилежними кінцями однієї шкали.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/mcgregors-theory-x-and-theory-y": {
+			"title": "Теорії X та Y Макгрегора",
+			"description": "Теорії X та Y Макгрегора описують два набори переконань керівників щодо людей.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/situational-leadership": {
+			"title": "Ситуаційне лідерство",
+			"description": "Ситуаційне лідерство стверджує, що єдиного найкращого стилю керівництва не існує.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/transformational-leadership": {
+			"title": "Трансформаційне лідерство",
+			"description": "Трансформаційне лідерство підносить відданість людей понад угоду «оплата за зусилля».",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/tuckmans-stages-of-team-development": {
+			"title": "Етапи розвитку команди Такмена",
+			"description": "Модель Такмена стверджує, що нові команди зазвичай проходять етапи формування, «штурму», нормування й продуктивної роботи, а пізніше додано етап…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/kotters-8-step-change-model": {
+			"title": "Восьмикрокова модель змін Коттера",
+			"description": "Восьмикрокова модель Коттера пояснює, чому великі організаційні зміни буксують, і задає послідовність, яка їх закріплює.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/organizational-culture-model": {
+			"title": "Модель організаційної культури Шейна",
+			"description": "Модель Шейна описує організаційну культуру трьома шарами.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/stakeholder-theory": {
+			"title": "Теорія зацікавлених сторін",
+			"description": "Теорія зацікавлених сторін стверджує, що компанія створює цінність через стосунки з усіма, хто впливає на неї або відчуває її вплив.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/peter-principle": {
+			"title": "Принцип Пітера",
+			"description": "Принцип Пітера стверджує, що в ієрархії людей підвищують доти, доки вони не опиняться на посаді, з якою не справляються, і там вони залишаються.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/structured-hiring": {
+			"title": "Структурований найм",
+			"description": "Структурований найм замінює інтуїцію в доборі персоналу чітким процесом.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/bounded-rationality": {
+			"title": "Обмежена раціональність",
+			"description": "Обмежена раціональність це спостереження Герберта Саймона.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/prospect-theory": {
+			"title": "Теорія перспектив",
+			"description": "Теорія перспектив описує, як люди насправді вибирають в умовах ризику.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/loss-aversion": {
+			"title": "Неприйняття втрат",
+			"description": "Неприйняття втрат це схильність відчувати біль від втрати сильніше, ніж радість від такого самого виграшу, у лабораторних дослідженнях часто приблизно вдвічі.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/anchoring-effect": {
+			"title": "Ефект якоря",
+			"description": "Ефект якоря це вплив першого побаченого числа на подальші оцінки людей, навіть якщо це число не має стосунку до справи.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/nudge-theory": {
+			"title": "Теорія підштовхування",
+			"description": "Теорія підштовхування стверджує, що людей можна спрямувати до кращого вибору, змінивши подачу варіантів, нічого не забороняючи і майже не змінюючи цін.",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/decision-matrix": {
+			"title": "Матриця рішень",
+			"description": "Матриця рішень оцінює кілька варіантів за зваженими критеріями в таблиці, і складний вибір перетворюється на набір менших суджень, які видно і які можна…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/second-order-thinking": {
+			"title": "Мислення другого порядку",
+			"description": "Мислення другого порядку означає питати «а що далі?» після очевидного результату рішення й простежувати, як з часом відреагують клієнти, конкуренти…",
+			"image": "/seo/theory.jpg"
+		},
+		"/theories/first-principles-thinking": {
+			"title": "Мислення від першооснов",
+			"description": "Мислення від першооснов розкладає проблему до фактів, що точно відомі як істинні, як-от фізичні обмеження, вартість матеріалів чи базова потреба клієнта, і…",
+			"image": "/seo/theory.jpg"
+		},
 		"/practices/porters-five-forces": {
-			"title": "Porter’s Five Forces: practice",
-			"description": "Ten checked questions and five written business tasks on Porter’s Five Forces, with sample answers and a scoring rubric.",
+			"title": "Практика: П’ять сил Портера",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: П’ять сил Портера.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/porters-generic-strategies": {
-			"title": "Porter’s Generic Strategies: practice",
-			"description": "Ten checked questions and five written business tasks on Porter’s Generic Strategies, with sample answers and a scoring rubric.",
+			"title": "Практика: Загальні конкурентні стратегії Портера",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Загальні конкурентні стратегії Портера.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/value-chain-analysis": {
-			"title": "Value Chain Analysis: practice",
-			"description": "Ten checked questions and five written business tasks on Value Chain Analysis, with sample answers and a scoring rubric.",
+			"title": "Практика: Аналіз ланцюга створення вартості",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Аналіз ланцюга створення вартості.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/swot-analysis": {
-			"title": "SWOT Analysis: practice",
-			"description": "Ten checked questions and five written business tasks on SWOT Analysis, with sample answers and a scoring rubric.",
+			"title": "Практика: SWOT-аналіз",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: SWOT-аналіз.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/pestel-analysis": {
-			"title": "PESTEL Analysis: practice",
-			"description": "Ten checked questions and five written business tasks on PESTEL Analysis, with sample answers and a scoring rubric.",
+			"title": "Практика: PESTEL-аналіз",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: PESTEL-аналіз.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/resource-based-view": {
-			"title": "Resource-Based View (RBV): practice",
-			"description": "Ten checked questions and five written business tasks on Resource-Based View (RBV), with sample answers and a scoring rubric.",
+			"title": "Практика: Ресурсний підхід (RBV)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ресурсний підхід (RBV).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/vrio-framework": {
-			"title": "VRIO Framework: practice",
-			"description": "Ten checked questions and five written business tasks on VRIO Framework, with sample answers and a scoring rubric.",
+			"title": "Практика: Модель VRIO",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Модель VRIO.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/core-competencies-theory": {
-			"title": "Core Competencies Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Core Competencies Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія ключових компетенцій",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія ключових компетенцій.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/blue-ocean-strategy": {
-			"title": "Blue Ocean Strategy: practice",
-			"description": "Ten checked questions and five written business tasks on Blue Ocean Strategy, with sample answers and a scoring rubric.",
+			"title": "Практика: Стратегія блакитного океану",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Стратегія блакитного океану.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/ansoff-matrix": {
-			"title": "Ansoff Matrix: practice",
-			"description": "Ten checked questions and five written business tasks on Ansoff Matrix, with sample answers and a scoring rubric.",
+			"title": "Практика: Матриця Ансоффа",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Матриця Ансоффа.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/bcg-growth-share-matrix": {
-			"title": "BCG Growth-Share Matrix: practice",
-			"description": "Ten checked questions and five written business tasks on BCG Growth-Share Matrix, with sample answers and a scoring rubric.",
+			"title": "Практика: Матриця зростання та частки ринку BCG",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Матриця зростання та частки ринку BCG.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/ge-mckinsey-nine-box-matrix": {
-			"title": "GE-McKinsey Nine-Box Matrix: practice",
-			"description": "Ten checked questions and five written business tasks on GE-McKinsey Nine-Box Matrix, with sample answers and a scoring rubric.",
+			"title": "Практика: Дев'ятиклітинкова матриця GE-McKinsey",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Дев'ятиклітинкова матриця GE-McKinsey.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/game-theory-in-business": {
-			"title": "Game Theory in Business: practice",
-			"description": "Ten checked questions and five written business tasks on Game Theory in Business, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія ігор у бізнесі",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія ігор у бізнесі.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/first-mover-advantage": {
-			"title": "First-Mover Advantage: practice",
-			"description": "Ten checked questions and five written business tasks on First-Mover Advantage, with sample answers and a scoring rubric.",
+			"title": "Практика: Перевага першопрохідця",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Перевага першопрохідця.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/economic-moats": {
-			"title": "Economic Moats: practice",
-			"description": "Ten checked questions and five written business tasks on Economic Moats, with sample answers and a scoring rubric.",
+			"title": "Практика: Економічні захисні переваги",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Економічні захисні переваги.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/disruptive-innovation-theory": {
-			"title": "Disruptive Innovation Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Disruptive Innovation Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія підривних інновацій",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія підривних інновацій.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/diffusion-of-innovations": {
-			"title": "Diffusion of Innovations: practice",
-			"description": "Ten checked questions and five written business tasks on Diffusion of Innovations, with sample answers and a scoring rubric.",
+			"title": "Практика: Дифузія інновацій",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Дифузія інновацій.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/crossing-the-chasm": {
-			"title": "Crossing the Chasm: practice",
-			"description": "Ten checked questions and five written business tasks on Crossing the Chasm, with sample answers and a scoring rubric.",
+			"title": "Практика: Подолання прірви",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Подолання прірви.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/lean-startup": {
-			"title": "Lean Startup (Build–Measure–Learn): practice",
-			"description": "Ten checked questions and five written business tasks on Lean Startup (Build–Measure–Learn), with sample answers and a scoring rubric.",
+			"title": "Практика: Ощадливий стартап (Створити, виміряти, навчитися)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ощадливий стартап (Створити, виміряти, навчитися).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/minimum-viable-product": {
-			"title": "Minimum Viable Product (MVP): practice",
-			"description": "Ten checked questions and five written business tasks on Minimum Viable Product (MVP), with sample answers and a scoring rubric.",
+			"title": "Практика: Мінімально життєздатний продукт (MVP)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Мінімально життєздатний продукт (MVP).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/product-market-fit": {
-			"title": "Product-Market Fit: practice",
-			"description": "Ten checked questions and five written business tasks on Product-Market Fit, with sample answers and a scoring rubric.",
+			"title": "Практика: Відповідність продукту ринку",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Відповідність продукту ринку.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/jobs-to-be-done": {
-			"title": "Jobs to Be Done (JTBD): practice",
-			"description": "Ten checked questions and five written business tasks on Jobs to Be Done (JTBD), with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія завдань клієнта (JTBD)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія завдань клієнта (JTBD).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/customer-development-model": {
-			"title": "Customer Development Model: practice",
-			"description": "Ten checked questions and five written business tasks on Customer Development Model, with sample answers and a scoring rubric.",
+			"title": "Практика: Модель розвитку клієнтів",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Модель розвитку клієнтів.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/business-model-canvas": {
-			"title": "Business Model Canvas: practice",
-			"description": "Ten checked questions and five written business tasks on Business Model Canvas, with sample answers and a scoring rubric.",
+			"title": "Практика: Канва бізнес-моделі",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Канва бізнес-моделі.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/lean-canvas": {
-			"title": "Lean Canvas: practice",
-			"description": "Ten checked questions and five written business tasks on Lean Canvas, with sample answers and a scoring rubric.",
+			"title": "Практика: Ощадлива канва",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ощадлива канва.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/value-proposition-canvas": {
-			"title": "Value Proposition Canvas: practice",
-			"description": "Ten checked questions and five written business tasks on Value Proposition Canvas, with sample answers and a scoring rubric.",
+			"title": "Практика: Канва ціннісної пропозиції",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Канва ціннісної пропозиції.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/effectuation-theory": {
-			"title": "Effectuation Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Effectuation Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія ефектуації",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія ефектуації.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/innovators-dilemma": {
-			"title": "Innovator's Dilemma: practice",
-			"description": "Ten checked questions and five written business tasks on Innovator's Dilemma, with sample answers and a scoring rubric.",
+			"title": "Практика: Дилема інноватора",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Дилема інноватора.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/hype-cycle": {
-			"title": "Hype Cycle: practice",
-			"description": "Ten checked questions and five written business tasks on Hype Cycle, with sample answers and a scoring rubric.",
+			"title": "Практика: Цикл ажіотажу",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Цикл ажіотажу.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/network-effects": {
-			"title": "Network Effects: practice",
-			"description": "Ten checked questions and five written business tasks on Network Effects, with sample answers and a scoring rubric.",
+			"title": "Практика: Мережеві ефекти",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Мережеві ефекти.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/two-sided-multi-sided-markets": {
-			"title": "Two-Sided / Multi-Sided Markets: practice",
-			"description": "Ten checked questions and five written business tasks on Two-Sided / Multi-Sided Markets, with sample answers and a scoring rubric.",
+			"title": "Практика: Двосторонні та багатосторонні ринки",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Двосторонні та багатосторонні ринки.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/platform-business-model": {
-			"title": "Platform Business Model: practice",
-			"description": "Ten checked questions and five written business tasks on Platform Business Model, with sample answers and a scoring rubric.",
+			"title": "Практика: Платформна бізнес-модель",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Платформна бізнес-модель.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/economies-of-scale": {
-			"title": "Economies of Scale: practice",
-			"description": "Ten checked questions and five written business tasks on Economies of Scale, with sample answers and a scoring rubric.",
+			"title": "Практика: Економія на масштабі",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Економія на масштабі.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/economies-of-scope": {
-			"title": "Economies of Scope: practice",
-			"description": "Ten checked questions and five written business tasks on Economies of Scope, with sample answers and a scoring rubric.",
+			"title": "Практика: Економія на різноманітності",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Економія на різноманітності.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/long-tail-theory": {
-			"title": "Long Tail Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Long Tail Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія довгого хвоста",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія довгого хвоста.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/flywheel-effect": {
-			"title": "Flywheel Effect: practice",
-			"description": "Ten checked questions and five written business tasks on Flywheel Effect, with sample answers and a scoring rubric.",
+			"title": "Практика: Ефект маховика",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ефект маховика.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/winner-takes-all-markets": {
-			"title": "Winner-Takes-All Markets: practice",
-			"description": "Ten checked questions and five written business tasks on Winner-Takes-All Markets, with sample answers and a scoring rubric.",
+			"title": "Практика: Ринки, де переможець отримує майже все",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ринки, де переможець отримує майже все.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/switching-costs-and-lock-in": {
-			"title": "Switching Costs & Lock-In: practice",
-			"description": "Ten checked questions and five written business tasks on Switching Costs & Lock-In, with sample answers and a scoring rubric.",
+			"title": "Практика: Витрати на перехід та прив’язка до постачальника",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Витрати на перехід та прив’язка до постачальника.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/aggregation-theory": {
-			"title": "Aggregation Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Aggregation Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія агрегаторів",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія агрегаторів.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/marketing-mix": {
-			"title": "Marketing Mix (4Ps / 7Ps): practice",
-			"description": "Ten checked questions and five written business tasks on Marketing Mix (4Ps / 7Ps), with sample answers and a scoring rubric.",
+			"title": "Практика: Маркетинговий комплекс (4P / 7P)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Маркетинговий комплекс (4P / 7P).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/stp": {
-			"title": "STP (Segmentation, Targeting, Positioning): practice",
-			"description": "Ten checked questions and five written business tasks on STP (Segmentation, Targeting, Positioning), with sample answers and a scoring rubric.",
+			"title": "Практика: STP (сегментування, вибір цільового ринку, позиціювання)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: STP (сегментування, вибір цільового ринку, позиціювання).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/customer-lifetime-value": {
-			"title": "Customer Lifetime Value (CLV/LTV): practice",
-			"description": "Ten checked questions and five written business tasks on Customer Lifetime Value (CLV/LTV), with sample answers and a scoring rubric.",
+			"title": "Практика: Пожиттєва цінність клієнта (CLV/LTV)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Пожиттєва цінність клієнта (CLV/LTV).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/aarrr-pirate-metrics": {
-			"title": "AARRR Pirate Metrics: practice",
-			"description": "Ten checked questions and five written business tasks on AARRR Pirate Metrics, with sample answers and a scoring rubric.",
+			"title": "Практика: Метрики AARRR («піратська» воронка)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Метрики AARRR («піратська» воронка).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/aida-model": {
-			"title": "AIDA Model: practice",
-			"description": "Ten checked questions and five written business tasks on AIDA Model, with sample answers and a scoring rubric.",
+			"title": "Практика: Модель AIDA",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Модель AIDA.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/customer-journey-mapping": {
-			"title": "Customer Journey Mapping: practice",
-			"description": "Ten checked questions and five written business tasks on Customer Journey Mapping, with sample answers and a scoring rubric.",
+			"title": "Практика: Картування шляху клієнта",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Картування шляху клієнта.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/brand-equity-model": {
-			"title": "Brand Equity Model: practice",
-			"description": "Ten checked questions and five written business tasks on Brand Equity Model, with sample answers and a scoring rubric.",
+			"title": "Практика: Модель капіталу бренду",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Модель капіталу бренду.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/positioning-theory": {
-			"title": "Positioning Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Positioning Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія позиціювання",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія позиціювання.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/freemium-model": {
-			"title": "Freemium Model: practice",
-			"description": "Ten checked questions and five written business tasks on Freemium Model, with sample answers and a scoring rubric.",
+			"title": "Практика: Модель Freemium",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Модель Freemium.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/pricing-strategy-theories": {
-			"title": "Pricing Strategy Theories (Value-Based, Cost-Plus, Penetration, Skimming): practice",
-			"description": "Ten checked questions and five written business tasks on Pricing Strategy Theories (Value-Based, Cost-Plus, Penetration, Skimming), with sample answers and a scoring rubric.",
+			"title": "Практика: Стратегії ціноутворення (ціннісна, витратна, проникнення, «зняття вершків»)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Стратегії ціноутворення (ціннісна, витратна, проникнення, «зняття вершків»).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/price-elasticity-of-demand": {
-			"title": "Price Elasticity of Demand: practice",
-			"description": "Ten checked questions and five written business tasks on Price Elasticity of Demand, with sample answers and a scoring rubric.",
+			"title": "Практика: Цінова еластичність попиту",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Цінова еластичність попиту.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/market-sizing": {
-			"title": "Market Sizing (TAM, SAM, SOM): practice",
-			"description": "Ten checked questions and five written business tasks on Market Sizing (TAM, SAM, SOM), with sample answers and a scoring rubric.",
+			"title": "Практика: Оцінка розміру ринку (TAM, SAM, SOM)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Оцінка розміру ринку (TAM, SAM, SOM).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/sales-funnel": {
-			"title": "Sales Funnel: practice",
-			"description": "Ten checked questions and five written business tasks on Sales Funnel, with sample answers and a scoring rubric.",
+			"title": "Практика: Воронка продажів",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Воронка продажів.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/customer-acquisition-cost": {
-			"title": "Customer Acquisition Cost (CAC): practice",
-			"description": "Ten checked questions and five written business tasks on Customer Acquisition Cost (CAC), with sample answers and a scoring rubric.",
+			"title": "Практика: Вартість залучення клієнта (CAC)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Вартість залучення клієнта (CAC).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/negotiation-and-batna": {
-			"title": "Negotiation and BATNA: practice",
-			"description": "Ten checked questions and five written business tasks on Negotiation and BATNA, with sample answers and a scoring rubric.",
+			"title": "Практика: Переговори та BATNA",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Переговори та BATNA.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/supply-and-demand": {
-			"title": "Supply and Demand: practice",
-			"description": "Ten checked questions and five written business tasks on Supply and Demand, with sample answers and a scoring rubric.",
+			"title": "Практика: Попит і пропозиція",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Попит і пропозиція.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/unit-economics": {
-			"title": "Unit Economics: practice",
-			"description": "Ten checked questions and five written business tasks on Unit Economics, with sample answers and a scoring rubric.",
+			"title": "Практика: Юніт-економіка",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Юніт-економіка.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/break-even-analysis": {
-			"title": "Break-Even Analysis: practice",
-			"description": "Ten checked questions and five written business tasks on Break-Even Analysis, with sample answers and a scoring rubric.",
+			"title": "Практика: Аналіз точки беззбитковості",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Аналіз точки беззбитковості.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/opportunity-cost": {
-			"title": "Opportunity Cost: practice",
-			"description": "Ten checked questions and five written business tasks on Opportunity Cost, with sample answers and a scoring rubric.",
+			"title": "Практика: Альтернативна вартість",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Альтернативна вартість.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/sunk-cost-fallacy": {
-			"title": "Sunk Cost Fallacy: practice",
-			"description": "Ten checked questions and five written business tasks on Sunk Cost Fallacy, with sample answers and a scoring rubric.",
+			"title": "Практика: Помилка неповернених витрат",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Помилка неповернених витрат.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/transaction-cost-economics": {
-			"title": "Transaction Cost Economics: practice",
-			"description": "Ten checked questions and five written business tasks on Transaction Cost Economics, with sample answers and a scoring rubric.",
+			"title": "Практика: Економіка трансакційних витрат",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Економіка трансакційних витрат.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/agency-theory": {
-			"title": "Agency Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Agency Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Агентська теорія",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Агентська теорія.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/time-value-of-money": {
-			"title": "Time Value of Money: practice",
-			"description": "Ten checked questions and five written business tasks on Time Value of Money, with sample answers and a scoring rubric.",
+			"title": "Практика: Часова вартість грошей",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Часова вартість грошей.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/return-on-investment": {
-			"title": "Return on Investment (ROI): practice",
-			"description": "Ten checked questions and five written business tasks on Return on Investment (ROI), with sample answers and a scoring rubric.",
+			"title": "Практика: Рентабельність інвестицій",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Рентабельність інвестицій.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/cash-flow-cycle": {
-			"title": "Cash Flow Cycle: practice",
-			"description": "Ten checked questions and five written business tasks on Cash Flow Cycle, with sample answers and a scoring rubric.",
+			"title": "Практика: Цикл руху грошових коштів",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Цикл руху грошових коштів.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/marginal-cost-and-marginal-revenue": {
-			"title": "Marginal Cost and Marginal Revenue: practice",
-			"description": "Ten checked questions and five written business tasks on Marginal Cost and Marginal Revenue, with sample answers and a scoring rubric.",
+			"title": "Практика: Граничні витрати та граничний дохід",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Граничні витрати та граничний дохід.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/pareto-principle": {
-			"title": "Pareto Principle (80/20 Rule): practice",
-			"description": "Ten checked questions and five written business tasks on Pareto Principle (80/20 Rule), with sample answers and a scoring rubric.",
+			"title": "Практика: Принцип Парето (правило 80/20)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Принцип Парето (правило 80/20).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/financial-statements": {
-			"title": "Financial Statements: practice",
-			"description": "Ten checked questions and five written business tasks on Financial Statements, with sample answers and a scoring rubric.",
+			"title": "Практика: Фінансова звітність",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Фінансова звітність.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/budgeting-and-forecasting": {
-			"title": "Budgeting and Forecasting: practice",
-			"description": "Ten checked questions and five written business tasks on Budgeting and Forecasting, with sample answers and a scoring rubric.",
+			"title": "Практика: Бюджетування та прогнозування",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Бюджетування та прогнозування.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/theory-of-constraints": {
-			"title": "Theory of Constraints: practice",
-			"description": "Ten checked questions and five written business tasks on Theory of Constraints, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія обмежень",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія обмежень.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/lean-management": {
-			"title": "Lean Management: practice",
-			"description": "Ten checked questions and five written business tasks on Lean Management, with sample answers and a scoring rubric.",
+			"title": "Практика: Ощадливе управління",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ощадливе управління.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/six-sigma": {
-			"title": "Six Sigma: practice",
-			"description": "Ten checked questions and five written business tasks on Six Sigma, with sample answers and a scoring rubric.",
+			"title": "Практика: Шість сигм (Six Sigma)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Шість сигм (Six Sigma).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/kaizen": {
-			"title": "Kaizen (Continuous Improvement): practice",
-			"description": "Ten checked questions and five written business tasks on Kaizen (Continuous Improvement), with sample answers and a scoring rubric.",
+			"title": "Практика: Кайдзен (безперервне вдосконалення)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Кайдзен (безперервне вдосконалення).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/just-in-time": {
-			"title": "Just-in-Time (JIT): practice",
-			"description": "Ten checked questions and five written business tasks on Just-in-Time (JIT), with sample answers and a scoring rubric.",
+			"title": "Практика: Точно вчасно (Just-in-Time)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Точно вчасно (Just-in-Time).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/okrs": {
-			"title": "OKRs (Objectives and Key Results): practice",
-			"description": "Ten checked questions and five written business tasks on OKRs (Objectives and Key Results), with sample answers and a scoring rubric.",
+			"title": "Практика: OKR (цілі та ключові результати)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: OKR (цілі та ключові результати).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/balanced-scorecard": {
-			"title": "Balanced Scorecard: practice",
-			"description": "Ten checked questions and five written business tasks on Balanced Scorecard, with sample answers and a scoring rubric.",
+			"title": "Практика: Збалансована система показників",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Збалансована система показників.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/pdca-cycle": {
-			"title": "PDCA Cycle (Plan–Do–Check–Act): practice",
-			"description": "Ten checked questions and five written business tasks on PDCA Cycle (Plan–Do–Check–Act), with sample answers and a scoring rubric.",
+			"title": "Практика: Цикл PDCA (плануй – виконуй – перевіряй – дій)",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Цикл PDCA (плануй – виконуй – перевіряй – дій).",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/eisenhower-matrix": {
-			"title": "Eisenhower Matrix: practice",
-			"description": "Ten checked questions and five written business tasks on Eisenhower Matrix, with sample answers and a scoring rubric.",
+			"title": "Практика: Матриця Ейзенхауера",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Матриця Ейзенхауера.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/maslows-hierarchy-of-needs": {
-			"title": "Maslow's Hierarchy of Needs: practice",
-			"description": "Ten checked questions and five written business tasks on Maslow's Hierarchy of Needs, with sample answers and a scoring rubric.",
+			"title": "Практика: Ієрархія потреб Маслоу",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ієрархія потреб Маслоу.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/herzbergs-two-factor-theory": {
-			"title": "Herzberg's Two-Factor Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Herzberg's Two-Factor Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Двофакторна теорія Герцберга",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Двофакторна теорія Герцберга.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/mcgregors-theory-x-and-theory-y": {
-			"title": "McGregor's Theory X and Theory Y: practice",
-			"description": "Ten checked questions and five written business tasks on McGregor's Theory X and Theory Y, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорії X та Y Макгрегора",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорії X та Y Макгрегора.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/situational-leadership": {
-			"title": "Situational Leadership: practice",
-			"description": "Ten checked questions and five written business tasks on Situational Leadership, with sample answers and a scoring rubric.",
+			"title": "Практика: Ситуаційне лідерство",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ситуаційне лідерство.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/transformational-leadership": {
-			"title": "Transformational Leadership: practice",
-			"description": "Ten checked questions and five written business tasks on Transformational Leadership, with sample answers and a scoring rubric.",
+			"title": "Практика: Трансформаційне лідерство",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Трансформаційне лідерство.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/tuckmans-stages-of-team-development": {
-			"title": "Tuckman's Stages of Team Development: practice",
-			"description": "Ten checked questions and five written business tasks on Tuckman's Stages of Team Development, with sample answers and a scoring rubric.",
+			"title": "Практика: Етапи розвитку команди Такмена",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Етапи розвитку команди Такмена.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/kotters-8-step-change-model": {
-			"title": "Kotter's 8-Step Change Model: practice",
-			"description": "Ten checked questions and five written business tasks on Kotter's 8-Step Change Model, with sample answers and a scoring rubric.",
+			"title": "Практика: Восьмикрокова модель змін Коттера",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Восьмикрокова модель змін Коттера.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/organizational-culture-model": {
-			"title": "Organizational Culture Model (Schein): practice",
-			"description": "Ten checked questions and five written business tasks on Organizational Culture Model (Schein), with sample answers and a scoring rubric.",
+			"title": "Практика: Модель організаційної культури Шейна",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Модель організаційної культури Шейна.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/stakeholder-theory": {
-			"title": "Stakeholder Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Stakeholder Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія зацікавлених сторін",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія зацікавлених сторін.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/peter-principle": {
-			"title": "Peter Principle: practice",
-			"description": "Ten checked questions and five written business tasks on Peter Principle, with sample answers and a scoring rubric.",
+			"title": "Практика: Принцип Пітера",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Принцип Пітера.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/structured-hiring": {
-			"title": "Structured Hiring: practice",
-			"description": "Ten checked questions and five written business tasks on Structured Hiring, with sample answers and a scoring rubric.",
+			"title": "Практика: Структурований найм",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Структурований найм.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/bounded-rationality": {
-			"title": "Bounded Rationality: practice",
-			"description": "Ten checked questions and five written business tasks on Bounded Rationality, with sample answers and a scoring rubric.",
+			"title": "Практика: Обмежена раціональність",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Обмежена раціональність.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/prospect-theory": {
-			"title": "Prospect Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Prospect Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія перспектив",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія перспектив.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/loss-aversion": {
-			"title": "Loss Aversion: practice",
-			"description": "Ten checked questions and five written business tasks on Loss Aversion, with sample answers and a scoring rubric.",
+			"title": "Практика: Неприйняття втрат",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Неприйняття втрат.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/anchoring-effect": {
-			"title": "Anchoring Effect: practice",
-			"description": "Ten checked questions and five written business tasks on Anchoring Effect, with sample answers and a scoring rubric.",
+			"title": "Практика: Ефект якоря",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Ефект якоря.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/nudge-theory": {
-			"title": "Nudge Theory: practice",
-			"description": "Ten checked questions and five written business tasks on Nudge Theory, with sample answers and a scoring rubric.",
+			"title": "Практика: Теорія підштовхування",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Теорія підштовхування.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/decision-matrix": {
-			"title": "Decision Matrix: practice",
-			"description": "Ten checked questions and five written business tasks on Decision Matrix, with sample answers and a scoring rubric.",
+			"title": "Практика: Матриця рішень",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Матриця рішень.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/second-order-thinking": {
-			"title": "Second-Order Thinking: practice",
-			"description": "Ten checked questions and five written business tasks on Second-Order Thinking, with sample answers and a scoring rubric.",
+			"title": "Практика: Мислення другого порядку",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Мислення другого порядку.",
 			"image": "/seo/practice.jpg"
 		},
 		"/practices/first-principles-thinking": {
-			"title": "First Principles Thinking: practice",
-			"description": "Ten checked questions and five written business tasks on First Principles Thinking, with sample answers and a scoring rubric.",
+			"title": "Практика: Мислення від першооснов",
+			"description": "Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: Мислення від першооснов.",
 			"image": "/seo/practice.jpg"
 		}
 	},
-	"logo": "/logo.png"
+	"logo": "/logo.png",
+	"lang": "uk",
+	"locale": "uk_UA"
 }

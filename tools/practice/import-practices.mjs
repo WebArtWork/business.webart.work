@@ -213,9 +213,9 @@ const company = JSON.parse(await readFile(companyFile, 'utf8'));
 const pageSeo = Object.fromEntries(Object.entries(company.pageSeo).filter(([route]) => !route.startsWith('/practices/')));
 for (const set of sets)
 	pageSeo[`/practices/${set.slug}`] = {
-		title: `${set.title.en}: practice`,
-		description: `Ten checked questions and five written business tasks on ${set.title.en}, with sample answers and a scoring rubric.`,
-		image: '/seo/practice.jpg',
+		title: `Практика: ${set.title.ua}`,
+		description: `Запитання та письмові бізнес-завдання зі зразками відповідей і критеріями оцінювання. Тема: ${set.title.ua}.`,
+		image: pageSeo['/practices'].image,
 	};
 company.pageSeo = pageSeo;
 await writeFile(companyFile, json(company));

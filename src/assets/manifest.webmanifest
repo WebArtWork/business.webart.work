@@ -1,12 +1,12 @@
 {
-	"name": "Business",
-	"short_name": "Business",
-	"description": "Learn the theories behind strategy, startups, marketing, finance and leadership, then prove what you know in practice.",
+	"name": "Бізнес",
+	"short_name": "Бізнес",
+	"description": "Вивчайте стратегію, маркетинг, фінанси й лідерство українською та англійською. Закріплюйте уроки практичними завданнями.",
 	"start_url": "/",
 	"scope": "/",
 	"display": "standalone",
-	"background_color": "#0f1724",
-	"theme_color": "#0f1724",
+	"background_color": "#0f1722",
+	"theme_color": "#0f1722",
 	"icons": [
 		{
 			"src": "/icons/icon-48.png",

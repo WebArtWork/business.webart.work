@@ -171,7 +171,7 @@ const companyFile = path.join(root, 'src/data/company/company.json');
 const company = JSON.parse(await readFile(companyFile, 'utf8'));
 const pageSeo = Object.fromEntries(Object.entries(company.pageSeo).filter(([route]) => !route.startsWith('/theories/')));
 for (const lesson of lessons)
-	pageSeo[`/theories/${lesson.slug}`] = { title: lesson.title.en, description: summaryOf(lesson.en.short), image: '/seo/theory.jpg' };
+	pageSeo[`/theories/${lesson.slug}`] = { title: lesson.title.ua, description: summaryOf(lesson.ua.short), image: pageSeo['/theories'].image };
 company.pageSeo = pageSeo;
 await writeFile(companyFile, JSON.stringify(company, null, '\t') + '\n');
 
