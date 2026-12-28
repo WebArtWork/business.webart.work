@@ -3,49 +3,20 @@
 }
 
 @if (mode === 'home' && !member()) {
-	<section class="grid items-center gap-10 py-12 md:grid-cols-2 md:py-24">
-		<div>
-			<p class="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
-				{{ 'Think like a founder' | t }}
-			</p>
-			<h1 class="text-4xl font-semibold leading-[1.1] tracking-tight sm:text-6xl">
-				{{ 'Build companies.' | t }}<br />{{ 'Understand' | t }}<br /><span class="text-brand">{{
-					'the theory behind them.' | t
-				}}</span>
+	<section class="ds business-hero my-5 grid items-center gap-6 rounded-2xl border border-line bg-card p-5 sm:my-8 sm:gap-8 sm:p-8 lg:grid-cols-2 lg:gap-12 lg:p-12" aria-labelledby="business-title">
+		<div class="min-w-0">
+			<h1 id="business-title" class="max-w-[15ch] text-4xl leading-tight font-semibold tracking-tight wrap-anywhere sm:text-5xl">
+				{{ 'Learn to build a business' | t }}
 			</h1>
-			<p class="mt-6 max-w-lg text-lg leading-relaxed text-fg/80">
-				{{
-					'Learn the theories behind strategy, startups, marketing, finance and leadership. Short and detailed lessons, real business cases and focused practice.'
-						| t
-				}}
+			<p class="mt-4 max-w-lg text-base leading-relaxed text-mute sm:text-lg">
+				{{ 'Study strategy, marketing, finance and leadership, then apply what you learn to business cases.' | t }}
 			</p>
-			<div class="mt-8 flex flex-wrap gap-3">
-				<a
-					class="rounded-lg bg-brand px-5 py-3 font-semibold text-brand-fg"
-					routerLink="/theories"
-					>{{ 'Start learning →' | t }}</a
-				>
-				<a
-					class="rounded-lg border border-line px-5 py-3 font-medium"
-					routerLink="/practices"
-					>{{ 'Practice the topics' | t }}</a
-				>
+			<div class="mt-6 flex flex-wrap gap-3">
+				<a class="ds-btn ds-btn-primary px-5 py-3 no-underline!" routerLink="/theories">{{ 'Browse lessons' | t }}</a>
+				<a class="ds-btn ds-btn-outline px-5 py-3 no-underline!" routerLink="/practices">{{ 'Browse exercises' | t }}</a>
 			</div>
-			<p class="mt-5 text-sm text-mute">
-				{{
-					'{count} lessons · Short and detailed versions · English and Ukrainian · No account required'
-						| t: { count: topicCount }
-				}}
-			</p>
 		</div>
-		<img
-			class="w-full rounded-2xl border border-line"
-			ngSrc="/hero.jpg"
-			width="1200"
-			height="630"
-			priority
-			[alt]="'Business theory and practice' | t"
-		/>
+		<img class="aspect-[5/4] w-full rounded-xl object-cover" ngSrc="/business-hero.jpg" width="800" height="640" priority alt="" />
 	</section>
 	<section class="border-t border-line py-10" aria-labelledby="approach">
 		<h2 id="approach" class="text-2xl font-semibold">

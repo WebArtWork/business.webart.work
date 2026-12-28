@@ -7,7 +7,7 @@ import { I18nService } from '../../feature/i18n/i18n.service';
 import { TPipe } from '../../feature/i18n/t.pipe';
 import { Localized, pick, THEORY_MODULES, THEORY_TOPICS } from '../../feature/theory/theory.data';
 
-/** The home page, the plain information pages and the not-found page. Translations: /i18n/pages/home/. */
+/** The home page, the plain information pages and the not-found page. */
 @Component({
 	imports: [DashboardComponent, RouterLink, NgOptimizedImage, TPipe],
 	templateUrl: './home.component.html',
@@ -27,10 +27,6 @@ export class HomeComponent {
 	protected readonly info = this.route.snapshot.data['info'] as
 		| { title: string; paragraphs: string[] }
 		| undefined;
-
-	constructor() {
-		this._i18n.usePage('/i18n/pages/home/');
-	}
 
 	/** A module's text in the active language. */
 	protected pick(text: Localized): string {

@@ -21,7 +21,10 @@ import { environment } from '../environments/environment';
 import { routes } from './app.routes';
 import { BootstrapService } from './feature/bootstrap/bootstrap.service';
 import { companyProfile } from './feature/company/company.data';
-import { deviceLanguage } from './feature/i18n/device-language';
+import english from '../i18n/en.json';
+import ukrainian from '../i18n/ua.json';
+import ukrainianHome from '../i18n/pages/home/ua.json';
+import ukrainianPrivacy from '../i18n/pages/privacy/ua.json';
 
 const initializeBootstrapData = (bootstrapService: BootstrapService) => () =>
 	bootstrapService.initialize();
@@ -62,8 +65,7 @@ export const appConfig: ApplicationConfig = {
 		provideTranslate({
 			defaultLanguage: environment.defaultLanguage,
 			languages: environment.languages,
-			folder: '/i18n/',
-			detectLanguage: [deviceLanguage],
+			translations: { en: english, ua: { ...ukrainian, ...ukrainianHome, ...ukrainianPrivacy } },
 		}),
 		{
 			provide: APP_INITIALIZER,

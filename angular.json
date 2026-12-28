@@ -49,7 +49,8 @@
 							{
 								"glob": "**/*",
 								"input": "src/assets",
-								"output": "/"
+								"output": "/",
+								"ignore": ["logo-illustrated.png"]
 							},
 							{
 								"glob": "**/*.json",

@@ -1,15 +1,15 @@
-/* Founder Studio: user-selected light and dark palettes. */
+/* Business brand colors for light and dark themes. */
 html:not([data-mode='dark']) {
 	color-scheme: light;
-	--background: #fbf5ec;
-	--card: #ffffff;
-	--foreground: #241b18;
-	--primary: #a7472c;
-	--muted: #f2e6d8;
-	--muted-foreground: #6c5348;
-	--border: #d7c4b5;
-	--primary-hover: #8d3822;
-	--primary-foreground: #ffffff;
+	--background: #f7f5ef;
+	--card: #fffdf8;
+	--foreground: #152235;
+	--primary: #825213;
+	--muted: #f1eadb;
+	--muted-foreground: #555460;
+	--border: #d8cdb7;
+	--primary-hover: #693f0b;
+	--primary-foreground: #fffaf0;
 	--radius: 0.75rem;
 	--success: #237247;
 	--warning: #8a6408;
@@ -23,10 +23,10 @@ html:not([data-mode='dark']) {
 	--inner-foreground: var(--foreground);
 	--secondary: var(--muted);
 	--secondary-foreground: var(--foreground);
-	--accent: var(--muted);
-	--accent-foreground: var(--foreground);
+	--accent: #f9edcc;
+	--accent-foreground: #693f0b;
 	--input: var(--card);
-	--ring: var(--primary);
+	--ring: #825213;
 	--track: var(--border);
 	--text: var(--foreground);
 	--strong: var(--foreground);
@@ -86,15 +86,15 @@ html:not([data-mode='dark']) {
 
 html[data-mode='dark'] {
 	color-scheme: dark;
-	--background: #241b18;
-	--card: #30231e;
-	--foreground: #f8ede2;
-	--primary: #f2ae83;
-	--muted: #3c2d26;
-	--muted-foreground: #d1b9a7;
-	--border: #765d4d;
-	--primary-hover: #ffc29e;
-	--primary-foreground: #241b18;
+	--background: #0f1722;
+	--card: #172434;
+	--foreground: #f8f4e9;
+	--primary: #f7c25b;
+	--muted: #213247;
+	--muted-foreground: #c3cad5;
+	--border: #526174;
+	--primary-hover: #ffd682;
+	--primary-foreground: #151e2b;
 	--radius: 0.75rem;
 	--success: #91d5ae;
 	--warning: #e5c66b;
@@ -108,10 +108,10 @@ html[data-mode='dark'] {
 	--inner-foreground: var(--foreground);
 	--secondary: var(--muted);
 	--secondary-foreground: var(--foreground);
-	--accent: var(--muted);
-	--accent-foreground: var(--foreground);
+	--accent: #293748;
+	--accent-foreground: #ffdc91;
 	--input: var(--card);
-	--ring: var(--primary);
+	--ring: #f7c25b;
 	--track: var(--border);
 	--text: var(--foreground);
 	--strong: var(--foreground);
@@ -212,4 +212,11 @@ html[data-mode] .ds .ds-textarea {
 		background: var(--accent);
 		color: var(--accent-foreground);
 	}
+}
+
+.business-hero {
+	box-shadow: var(--shadow-card);
+}
+.business-hero h1 {
+	color: var(--accent-foreground);
 }
